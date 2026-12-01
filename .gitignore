@@ -219,4 +219,7 @@ __marimo__/
 
 .agnentic_chatbot/
 notebooks/
-database/
+database/faiss_db
+chatbot.db
+chatbot.db-shm
+chatbot.db-wal
